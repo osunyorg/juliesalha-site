@@ -47,4 +47,11 @@ items:
   new_tab: true
   children: []
   descendants_targets: []
+- title: Recevoir mon carnet de création gratuit
+  slug: recevoir-mon-carnet-de-creation-gratuit
+  target: https://tally.so/r/e56x6O
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
 
